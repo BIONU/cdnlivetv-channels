@@ -3,7 +3,7 @@
     "name": "CDN Live TV",
     "website": "https://cdnlivetv.tv",
     "source_api": "https://api.cdnlivetv.tv/api/v1/channels/?user=cdnlivetv&plan=free",
-    "fetched_at": "2026-11-29T11:08:33.658721+00:00",
+    "fetched_at": "2026-11-29T19:37:52.152486+00:00",
     "total_categories": 2,
     "total_channels": 2,
     "skipped_channels": 403
